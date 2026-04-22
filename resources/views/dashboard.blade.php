@@ -1,0 +1,13 @@
+@extends('adminlte::page')
+@section('title', 'Dashboard')
+@section('content_header')
+    <h1>Dashboard</h1>
+@endsection
+@section('content')
+    <div class="card">
+        <div class="card-body">
+            <h5>Selamat Datang, {{ auth()->user()->name }}!</h5>
+            <p>Anda login sebagai: <strong>{{ auth()->user()->role }}</strong></p>
+        </div>
+    </div>
+@endsection
